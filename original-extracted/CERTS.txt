@@ -1,0 +1,12 @@
+=== base.apk
+Signer #1 certificate DN: CN=Gelex, OU=KyThuat, O=Gelex, L=HN, ST=HN, C=VN
+Signer #1 certificate SHA-256 digest: d67ddddf39c00ac6757d213c8f03cdd8f4dc0f300f0ca71e9622e4aefa967ca1
+=== split_config.arm64_v8a.apk
+Signer #1 certificate DN: CN=Gelex, OU=KyThuat, O=Gelex, L=HN, ST=HN, C=VN
+Signer #1 certificate SHA-256 digest: d67ddddf39c00ac6757d213c8f03cdd8f4dc0f300f0ca71e9622e4aefa967ca1
+=== split_config.vi.apk
+Signer #1 certificate DN: CN=Gelex, OU=KyThuat, O=Gelex, L=HN, ST=HN, C=VN
+Signer #1 certificate SHA-256 digest: d67ddddf39c00ac6757d213c8f03cdd8f4dc0f300f0ca71e9622e4aefa967ca1
+=== split_config.xxxhdpi.apk
+Signer #1 certificate DN: CN=Gelex, OU=KyThuat, O=Gelex, L=HN, ST=HN, C=VN
+Signer #1 certificate SHA-256 digest: d67ddddf39c00ac6757d213c8f03cdd8f4dc0f300f0ca71e9622e4aefa967ca1
