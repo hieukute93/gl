@@ -1,0 +1,62 @@
+Manifest-Version: 1.0
+
+Name: AndroidManifest.xml
+SHA1-Digest: HCNEPa1/UgZuS0cSB/Bdp4w1UOo=
+
+Name: lib/arm64-v8a/libc++_shared.so
+SHA1-Digest: M5hJVIXToADR5b2mvYuj0OWrUQo=
+
+Name: lib/arm64-v8a/libfb.so
+SHA1-Digest: rHogwDMUgqwXqpwfl/na7hmxSIs=
+
+Name: lib/arm64-v8a/libfolly_futures.so
+SHA1-Digest: msSQ90nYBG3mJZC0JndwIykiM2o=
+
+Name: lib/arm64-v8a/libfolly_json.so
+SHA1-Digest: wAgmAcqMNRGdi4ASRBG0/Le2SAs=
+
+Name: lib/arm64-v8a/libglog.so
+SHA1-Digest: FqNF2x59TYoCvtb2uFWfzEm/H38=
+
+Name: lib/arm64-v8a/libglog_init.so
+SHA1-Digest: 1lZE2D5isqxrUMTDkly3zQdB/XY=
+
+Name: lib/arm64-v8a/libhermes-executor-debug.so
+SHA1-Digest: NmEyFc+4RTSw24z6K02S19lxmz4=
+
+Name: lib/arm64-v8a/libhermes-executor-release.so
+SHA1-Digest: 4PuHs8tlj1qipWK14vuT3uPttAQ=
+
+Name: lib/arm64-v8a/libhermes-inspector.so
+SHA1-Digest: GnkE2K6HY+FmchFeoht4ndbgpN4=
+
+Name: lib/arm64-v8a/libimagepipeline.so
+SHA1-Digest: LPJ1lEPOuFVGmcoNgXZUQaEwC3w=
+
+Name: lib/arm64-v8a/libjsc.so
+SHA1-Digest: ZYmxM1Sl9kF+KUXEdNIeXG6BT2M=
+
+Name: lib/arm64-v8a/libjscexecutor.so
+SHA1-Digest: 3j4utsXjCy13l6Vxo3J7pEvC8Xs=
+
+Name: lib/arm64-v8a/libjsijniprofiler.so
+SHA1-Digest: tLJT00phXM336zqbjkb3uQA02ow=
+
+Name: lib/arm64-v8a/libjsinspector.so
+SHA1-Digest: taVDX3T+fl/l6qRHIqtIP28yjSk=
+
+Name: lib/arm64-v8a/libnative-filters.so
+SHA1-Digest: Mye34AhpVrq2F4Ce6OZyslmzKv0=
+
+Name: lib/arm64-v8a/libnative-imagetranscoder.so
+SHA1-Digest: M/Eue36ecnqMa5i5udG9PTUx5CI=
+
+Name: lib/arm64-v8a/libreactnativeblob.so
+SHA1-Digest: KfIfvMQMhVJn0P721QeBBOBT6eo=
+
+Name: lib/arm64-v8a/libreactnativejni.so
+SHA1-Digest: CLujzWVjqWHbOJGrSLZFh1UbJgs=
+
+Name: lib/arm64-v8a/libyoga.so
+SHA1-Digest: nfmes9qr8uEzwgWN+D368FajkLc=
+

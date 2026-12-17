@@ -1,0 +1,65 @@
+Signature-Version: 1.0
+Created-By: 1.0 (Android)
+SHA1-Digest-Manifest: 3/0P1T+QRDn8FI/XnkXK2el6WTE=
+X-Android-APK-Signed: 2, 3
+
+Name: AndroidManifest.xml
+SHA1-Digest: b//a7Pfoa4nJFfioSQYYEy7U9UQ=
+
+Name: lib/arm64-v8a/libc++_shared.so
+SHA1-Digest: bt8uoafChdXIJ7DYhyRTFaryc/o=
+
+Name: lib/arm64-v8a/libfb.so
+SHA1-Digest: x/SO33Wo9DkC+vc8tQQUatY6p+U=
+
+Name: lib/arm64-v8a/libfolly_futures.so
+SHA1-Digest: o0nM9+BQQJO5VWiE+s0VSdgzkYg=
+
+Name: lib/arm64-v8a/libfolly_json.so
+SHA1-Digest: MYr1qGnYIcr2LT7tBqi7cXUCEKY=
+
+Name: lib/arm64-v8a/libglog.so
+SHA1-Digest: cTARMK68cONG9ngD9wY/UiDvzOo=
+
+Name: lib/arm64-v8a/libglog_init.so
+SHA1-Digest: 5BlicNsSLh2BVmOnP3Ho/JvIuTE=
+
+Name: lib/arm64-v8a/libhermes-executor-debug.so
+SHA1-Digest: VY20EUC3VTndOWOtdVw0U5oNe9w=
+
+Name: lib/arm64-v8a/libhermes-executor-release.so
+SHA1-Digest: SSAlRo/5WQKYY5PrjdTOjGkhC5w=
+
+Name: lib/arm64-v8a/libhermes-inspector.so
+SHA1-Digest: fBoJNqwl84Xe+UKCQ2Oqj5vprCA=
+
+Name: lib/arm64-v8a/libimagepipeline.so
+SHA1-Digest: LbIEMoAQcuims9xTsSt+AonIEzg=
+
+Name: lib/arm64-v8a/libjsc.so
+SHA1-Digest: cdQXiKXeQQocRs7urLFjQE5Jcsc=
+
+Name: lib/arm64-v8a/libjscexecutor.so
+SHA1-Digest: nHx+KA8n59ILJCt+bzt6Ea+WLW4=
+
+Name: lib/arm64-v8a/libjsijniprofiler.so
+SHA1-Digest: vJdjmRpjjL4VAc2TS+l8yBYV7KU=
+
+Name: lib/arm64-v8a/libjsinspector.so
+SHA1-Digest: F3O5QQOIx/R4mwW7lQtkGjOEGWs=
+
+Name: lib/arm64-v8a/libnative-filters.so
+SHA1-Digest: N2mhL3gC37mqGK7b5rUBASUhLh8=
+
+Name: lib/arm64-v8a/libnative-imagetranscoder.so
+SHA1-Digest: T+v6N0TQqQyYhk9xSzkUvZge5WU=
+
+Name: lib/arm64-v8a/libreactnativeblob.so
+SHA1-Digest: iz5BFOXotdwAr/ARRrKUMtYXRvc=
+
+Name: lib/arm64-v8a/libreactnativejni.so
+SHA1-Digest: 97AQdONTeX95iedFJwnWsk2pNNQ=
+
+Name: lib/arm64-v8a/libyoga.so
+SHA1-Digest: YE4xMXK+5Uz+PY6rkm7QtG2BXK0=
+
